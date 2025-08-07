@@ -1,0 +1,3 @@
+- In this project I created a simple First in first out queue
+- There was a vague blueprint created by our professor and he told us what functions should be implemented
+- Rest was up to students
